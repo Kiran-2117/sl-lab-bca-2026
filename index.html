@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript within HTML</title>
+</head>
+<body>
+    <h1>Embedding JavaScript with HTML </h1>
+    <p>This is an example of how to embed the JavaScript within a HTML document.</p> 
+    <span id="message"></span>
+    <ul id="dataList">
+       
+        <!-- javascrippt will dynamically add list items here -->
+    </ul>
+     <!-- internal javascript -->
+    <script>
+        // console.log is used to print the mesage in the console
+        console.log("Hello, this is a message form JavaScript code embdded in the HTML document!");
+
+        // deletig html element with id message and assigining to a variable
+        const messageElement = document.getElementById("message");
+
+
+        messageElement.textContent = "This message is displayed using JavaScript";
+
+        //Calculation with Arthematic Operator
+        const markedPrice= 152.25;
+        const discount= 0.15;  //150 discount
+        const vatAmount= markedPrice * 0.05;  //50 VaT
+        const discountAmount= markedPrice * discount;
+        //discount amount
+
+        const finalPrice= markedPrice-discountAmount+ vatAmount;
+
+        console.log("Final price after idscount and Vat:" +
+        finalPrice.toFixed(2));
+
+    </script>
+    <!-- external javascript -->
+    <script src="data.js"></script>
+</body>
+</html>
